@@ -18,3 +18,4 @@ Create a structured **Shared Cloud Space for Course Materials** that organizes a
 * Saves time by keeping all course files in one central, easy-to-navigate cloud space.
 * Ensures everyone accesses the most up-to-date version of study materials without confusion.
 * Reduces reliance on scattered messages and prevents important files from getting lost.
+* Supports mobile and desktop access anytime from anywhere.
